@@ -1,125 +1,335 @@
 <div align="center">
 
-# Miguel Arosemena
-### Estudiante de Ingeniería de Software | Data · Fullstack · ML
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,50:3B0A0A,100:E50914&height=220&section=header&text=MIGUEL%20AROSEMA&fontSize=55&fontColor=FFFFFF&fontAlignY=38&animation=twinkling&desc=SOFTWARE%20ENGINEERING%20%7C%20DATA%20%7C%20MACHINE%20LEARNING%20%7C%20FULLSTACK&descAlignY=60&descSize=15" width="100%"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/miguel-arosemena-04b9b3350/)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:miguelarosemena626@gmail.com)
-[![Universidad](https://img.shields.io/badge/UTP-Ingeniería%20de%20Software-blue?style=for-the-badge)](https://utp.ac.pa)
+<br>
+
+<a href="https://github.com/miguelarosemena">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=E50914&center=true&vCenter=true&width=700&lines=Building+things+that+solve+real+problems.;Turning+data+into+decisions.;Engineering+systems+with+purpose.;Learning+by+building.;From+data+to+production." alt="Typing SVG" />
+</a>
+
+<br><br>
+
+<a href="https://www.linkedin.com/in/miguel-arosemena-04b9b3350/">
+<img src="https://img.shields.io/badge/LINKEDIN-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=E50914" />
+</a>
+&nbsp;
+<a href="mailto:miguelarosemena626@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-0D0D0D?style=for-the-badge&logo=gmail&logoColor=E50914" />
+</a>
+&nbsp;
+<a href="https://utp.ac.pa">
+<img src="https://img.shields.io/badge/UTP-0D0D0D?style=for-the-badge&logo=academia&logoColor=E50914" />
+</a>
+
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=miguelarosemena&label=PROFILE+VIEWS&color=E50914&style=flat-square" />
 
 </div>
 
 ---
 
-## 👨‍💻 Sobre mí
+<div align="center">
 
-Estudiante de cuarto año de **Ingeniería de Software** en la Universidad Tecnológica de Panamá, especializado en análisis de datos, machine learning y desarrollo fullstack. Me enfoco en construir proyectos reales que demuestren habilidades técnicas aplicadas — no solo teoría.
+### `> whoami`
 
-- 🎓 Licenciatura en Ingeniería de Software — UTP (2023 – Actualidad)
-- 🌍 Ciudad de Panamá, Panamá
-- 🤖 Interesado en Data Engineering, ML aplicado e IA generativa-
+</div>
 
----
+```python
+class MiguelArosemena:
 
-## 🛠️ Stack Tecnológico
+    role = "Software Engineering Student"
+    university = "Universidad Tecnológica de Panamá"
+    location = "Panama City, Panama"
 
-### Lenguajes
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML%2FCSS-E34F26?style=flat-square&logo=html5&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+    focus = [
+        "Data Engineering",
+        "Machine Learning",
+        "Fullstack Development",
+        "Generative AI"
+    ]
 
-### Data & ML
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+    currently = "Building projects that turn ideas into working systems."
 
-### Bases de Datos
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-### Cloud & Tools
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=android-studio&logoColor=white)
-![GNS3](https://img.shields.io/badge/GNS3-Network-blue?style=flat-square)
-
----
-
-## 🚀 Proyectos Destacados
-
-### 🎵 [Spotify Music Analysis Platform](https://github.com/miguelarosemena/spotify-music-analysis)
-> Pipeline completo de Data Science sobre 113,999 canciones de Spotify
-
-- Limpieza de datos, EDA y feature engineering con **Pandas / NumPy**
-- **KMeans Clustering + PCA** (Scikit-learn) para clasificar canciones en 6 grupos por perfil de audio
-- **Song Finder** con NearestNeighbors — recomienda canciones similares en tiempo real
-- Dashboard interactivo con **Streamlit + Plotly** (4 páginas: Overview, Feature Analysis, Clusters, Song Finder)
-- Pipeline **ETL a PostgreSQL** vía SQLAlchemy con consultas analíticas SQL
-
-`Python` `Pandas` `Scikit-learn` `Streamlit` `Plotly` `PostgreSQL` `KMeans` `PCA` `ETL`
-
----
-
-### 🎬 Sistema Web de Gestión de Cine
-> Aplicación web fullstack para gestión de salas, horarios y reservas
-
-- Interfaz responsive para venta de boletos y administración de salas con **HTML/CSS**
-- Sistema de reservas en tiempo real con selección de asientos mediante **JSP**
-- Base de datos **MySQL** con más de 10 tablas normalizadas
-- Documentación técnica con **diagramas UML**
-
-`Java` `JSP` `MySQL` `HTML/CSS` `UML`
-
----
-
-### 🍕 Base de Datos para Cadena de Restaurantes
-> Diseño relacional para 6 sucursales con inventario, proveedores y personal
-
-- Esquema normalizado hasta **3FN** en más de 15 tablas
-- **Procedimientos almacenados** para informes de ventas diarias e inventario
-- Diagrama ER con cardinalidades precisas
-
-`MySQL` `SQL` `Diseño Relacional` `3FN`
-
----
-
-## 📊 Áreas de Interés
-
-```
-Data Engineering     ████████████░░░  80%
-Machine Learning     ███████████░░░░  75%
-Desarrollo Fullstack ██████████░░░░░  70%
-Cloud (AWS)          ████████░░░░░░░  55%
-NLP & IA Generativa  ████████░░░░░░░  55%
-
+    philosophy = "Build things. Learn by doing. Ship real projects."
 ```
 
----
-
-
-
----
-
-## 🌐 Redes y Herramientas de Red
-
-Experiencia con **GNS3** y **Wireshark** en configuración de redes:
-- Configuración de **OSPF** en entornos simulados
-- Análisis de tráfico **ARP / ICMP / IPv6** con capturas reales
-- Comparación y análisis de protocolos **TCP/UDP**
-- Subnetting y **VLSM**
+> 🎓 **Fourth-year Software Engineering student** focused on building practical systems across the intersection of **data, software engineering and machine learning**.
+>
+> I enjoy taking a problem from **raw data → architecture → implementation → visualization → deployment**.
+>
+> My goal isn't just to learn technologies — it's to understand **how they fit together to create useful products**.
 
 ---
 
 <div align="center">
 
+## 🔴 `SYSTEM STATUS`
+
+|    🧠 Learning   |     ⚙️ Building     |    🚀 Exploring    |
+| :--------------: | :-----------------: | :----------------: |
+| Data Engineering |  Fullstack Systems  |    Generative AI   |
+| Machine Learning |    Data Pipelines   | Cloud Architecture |
+|  SQL & Databases | Analytics Platforms |         NLP        |
+
+</div>
+
+---
+
+# 🧬 Tech Arsenal
+
+<div align="center">
+
+### `LANGUAGES`
+
+<img src="https://skillicons.dev/icons?i=python,java,c,php,html,css&theme=dark" />
+
+<br><br>
+
+### `DATA · ML · ANALYTICS`
+
+<img src="https://skillicons.dev/icons?i=python,pandas,numpy,sklearn&theme=dark" />
+
+<br><br>
+
+### `DATABASES`
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark" />
+
+<br><br>
+
+### `TOOLS · CLOUD · ENVIRONMENT`
+
+<img src="https://skillicons.dev/icons?i=aws,git,github,androidstudio&theme=dark" />
+
+<br><br>
+
+<img src="https://img.shields.io/badge/GNS3-0D0D0D?style=for-the-badge&logoColor=E50914" />
+<img src="https://img.shields.io/badge/Wireshark-0D0D0D?style=for-the-badge&logo=wireshark&logoColor=E50914" />
+<img src="https://img.shields.io/badge/Google%20Colab-0D0D0D?style=for-the-badge&logo=googlecolab&logoColor=E50914" />
+<img src="https://img.shields.io/badge/Streamlit-0D0D0D?style=for-the-badge&logo=streamlit&logoColor=E50914" />
+<img src="https://img.shields.io/badge/Plotly-0D0D0D?style=for-the-badge&logo=plotly&logoColor=E50914" />
+
+</div>
+
+---
+
+# 🚀 Featured Projects
+
+<div align="center">
+
+## 🎵 Spotify Music Analysis Platform
+
+<a href="https://github.com/miguelarosemena/spotify-music-analysis">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-E50914?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+> **A complete Data Science platform built around 113,999 Spotify tracks.**
+
+```text
+RAW DATA
+    │
+    ▼
+ETL PIPELINE ───────► PostgreSQL
+    │
+    ▼
+DATA CLEANING
+    │
+    ▼
+EDA + FEATURE ENGINEERING
+    │
+    ▼
+KMEANS + PCA
+    │
+    ▼
+SIMILARITY ENGINE
+    │
+    ▼
+STREAMLIT DASHBOARD
+```
+
+**Highlights**
+
+* 🧹 Data cleaning and feature engineering with **Pandas / NumPy**
+* 🧠 **KMeans + PCA** to classify tracks into 6 audio profiles
+* 🔎 **NearestNeighbors** recommendation engine
+* 📊 Interactive analytics with **Streamlit + Plotly**
+* 🗄️ ETL pipeline to **PostgreSQL** using SQLAlchemy
+* 📈 Analytical SQL queries for data exploration
+
+`Python` `Pandas` `NumPy` `Scikit-learn` `KMeans` `PCA` `Streamlit` `Plotly` `PostgreSQL` `SQLAlchemy` `ETL`
+
+---
+
+<div align="center">
+
+## 🎬 Cinema Management System
+
+</div>
+
+> **Fullstack web application for cinema operations, scheduling and ticket reservations.**
+
+**Architecture**
+
+`USER` → `WEB INTERFACE` → `JSP` → `JAVA` → `MYSQL`
+
+**Highlights**
+
+* 🎟️ Ticket purchasing and seat selection
+* 🏢 Cinema room management
+* 🕐 Movie scheduling system
+* 🗄️ Relational database with 10+ normalized tables
+* 📱 Responsive HTML/CSS interface
+* 📐 UML technical documentation
+
+`Java` `JSP` `MySQL` `HTML` `CSS` `UML`
+
+---
+
+<div align="center">
+
+## 🍕 Restaurant Chain Database
+
+</div>
+
+> **Relational database architecture designed for a multi-branch restaurant operation.**
+
+**Highlights**
+
+* 🏪 6 branches
+* 📦 Inventory management
+* 🚚 Supplier management
+* 👥 Employee management
+* 🧩 15+ normalized tables
+* 📐 Database design up to **3NF**
+* ⚙️ Stored procedures for sales and inventory reports
+* 🔗 ER diagram with precise cardinalities
+
+`MySQL` `SQL` `Relational Design` `3NF` `Stored Procedures`
+
+---
+
+# 📡 Networking Lab
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D0D0D&height=2&section=header" width="80%"/>
+
+</div>
+
+> Exploring networks not only from the code — but from the packets moving underneath.
+
+```text
+┌───────────────────────────────────────────────┐
+│                 NETWORK LAB                   │
+├───────────────────────────────────────────────┤
+│                                               │
+│  OSPF              Routing & Network Design   │
+│  ARP / ICMP        Traffic Analysis           │
+│  IPv6              Network Protocols          │
+│  TCP / UDP         Protocol Comparison        │
+│  VLSM              Subnetting                  │
+│                                               │
+└───────────────────────────────────────────────┘
+```
+
+Tools used:
+
+`GNS3` `Wireshark`
+
+---
+
+# 📊 Areas of Interest
+
+<div align="center">
+
+| Domain                   |         Interest         |
+| :----------------------- | :----------------------: |
+| 🏗️ Data Engineering     | ████████████████░░░░ 80% |
+| 🤖 Machine Learning      | ███████████████░░░░░ 75% |
+| 💻 Fullstack Development | ██████████████░░░░░░ 70% |
+| ☁️ Cloud / AWS           | ███████████░░░░░░░░░ 55% |
+| 🧠 NLP & Generative AI   | ███████████░░░░░░░░░ 55% |
+
+</div>
+
+---
+
+# 📈 GitHub Activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=miguelarosemena&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=E50914&icon_color=E50914&text_color=FFFFFF&ring_color=E50914" height="180"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=miguelarosemena&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=E50914&text_color=FFFFFF" height="180"/>
+
+<br><br>
+
+<img src="https://streak-stats.demolab.com?user=miguelarosemena&hide_border=true&background=0D0D0D&ring=E50914&fire=E50914&currStreakLabel=E50914&sideLabels=FFFFFF&dates=888888&currStreakNum=FFFFFF&sideNums=FFFFFF" />
+
+</div>
+
+---
+
+# 🧭 Current Mission
+
+```text
+                    ┌───────────────────┐
+                    │    RAW PROBLEM    │
+                    └─────────┬─────────┘
+                              │
+                              ▼
+                    ┌───────────────────┐
+                    │       DATA        │
+                    └─────────┬─────────┘
+                              │
+                              ▼
+              ┌───────────────────────────────┐
+              │       ENGINEERING             │
+              │                               │
+              │  Architecture · Code · SQL   │
+              └───────────────┬───────────────┘
+                              │
+                              ▼
+                    ┌───────────────────┐
+                    │    INTELLIGENCE   │
+                    │                   │
+                    │    ML · AI · NLP  │
+                    └─────────┬─────────┘
+                              │
+                              ▼
+                    ┌───────────────────┐
+                    │     REAL WORLD    │
+                    │                   │
+                    │  Useful Software  │
+                    └───────────────────┘
+```
+
+<div align="center">
+
+### 🔴 I don't want to just write code.
+
+### I want to understand the system behind it.
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3500&pause=1200&color=E50914&center=true&vCenter=true&width=600&lines=Data+%E2%86%92+Engineering+%E2%86%92+Intelligence+%E2%86%92+Impact" />
+
+<br><br>
+
+📍 **Panama City, Panama**
+
+📧 **[miguelarosemena626@gmail.com](mailto:miguelarosemena626@gmail.com)**
+
+<br>
+
 *"Build things. Learn by doing. Ship real projects."*
 
-📍 Ciudad de Panamá, Panamá &nbsp;|&nbsp; 📧 miguelarosemena626@gmail.com
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E50914,50:3B0A0A,100:0D0D0D&height=120&section=footer&animation=twinkling" width="100%"/>
 
 </div>
