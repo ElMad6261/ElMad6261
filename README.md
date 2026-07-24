@@ -99,21 +99,12 @@ Machine Learning     ███████████░░░░  75%
 Desarrollo Fullstack ██████████░░░░░  70%
 Cloud (AWS)          ████████░░░░░░░  55%
 NLP & IA Generativa  ████████░░░░░░░  55%
-Game Dev (Godot 4)   ██████░░░░░░░░░  40%
-3D Modeling (Blender)██████░░░░░░░░░  40%
+
 ```
 
 ---
 
-## 🎓 Certificaciones
 
-| Certificación | Emisor | Año |
-|---|---|---|
-| AWS Academy Graduate — Cloud Foundations | Amazon Web Services | Feb 2026 |
-| AWS Academy Graduate — ML for NLP | Amazon Web Services | Dic 2025 |
-| Data Science Essentials With Python | Cisco | Mar 2026 |
-| Power BI for Beginners | Simplilearn | Ene 2026 |
-| EF SET English Certificate C1 — 70/100 | EF SET | Abr 2025 |
 
 ---
 
