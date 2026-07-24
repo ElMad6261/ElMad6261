@@ -17,9 +17,7 @@ Estudiante de cuarto año de **Ingeniería de Software** en la Universidad Tecno
 
 - 🎓 Licenciatura en Ingeniería de Software — UTP (2023 – Actualidad)
 - 🌍 Ciudad de Panamá, Panamá
-- 🌐 Inglés C1 Advanced — EF SET 70/100
-- 🤖 Interesado en Data Engineering, ML aplicado e IA generativa
-- 🎮 Proyecto personal en desarrollo: game dev con Godot 4 + pixel art
+- 🤖 Interesado en Data Engineering, ML aplicado e IA generativa-
 
 ---
 
